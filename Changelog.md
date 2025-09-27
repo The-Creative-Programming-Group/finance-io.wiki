@@ -2,8 +2,6 @@
 
 All notable changes to this project will be documented in this file.  
 
-Please use the Keywords 
-
 ## [Beta] - 2025-09-27
 
 ### Pull Request #45 (chore: add drizzle folder to .gitignore, add CONTRIBUTING and README)- Initial release of the project
