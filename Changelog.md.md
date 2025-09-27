@@ -1,21 +1,16 @@
 # Changelog
 
 All notable changes to this project will be documented in this file.  
-The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and Semantic Versioning.
 
-## [1.0.0] - 2025-09-27
-### Added
-- Initial release of the project
-- Basic project structure and setup
-- Core functionality implemented
-- README with project overview and setup instructions
-- Initial configuration files (linting, formatting, CI/CD)
+Please use the Keywords 
 
-### Fixed
-- N/A
+## [Beta] - 2025-09-27
 
-### Changed
-- N/A
+### Pull Request #45 (chore: add drizzle folder to .gitignore, add CONTRIBUTING and README)- Initial release of the project
 
-### Removed
-- N/A
+### # Documentation
+- Overhauled README with comprehensive onboarding, setup, and troubleshooting.
+- Updated app configuration (ownership, project ID, router placeholder, default env value).
+- Expanded .gitignore to exclude IDE folders, migrations, and project-specific directories.
+- Fixed a minor comment typo.
+- Added development-only diagnostic logging to aid setup and debugging.
