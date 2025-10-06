@@ -1,14 +1,14 @@
-👤 Murtaza Baka
+### 👤 Murtaza Baka
 
-Role: Team Manager 
-Location: Afghanistan 
+- Role: Team Manager / Project Manager
+- Location: Afghanistan 
 
-👤 Jakob Rössner
+### 👤 Jakob Rössner
 
-Role: Head of Finance.io / CO-CEO
-Location: Germany
+- Role: Head of Finance.io / Co-CEO
+- Location: Germany
 
-👤 Fabius Schurig
+### 👤 Fabius Schurig
 
-Rolle: Head of Finance.io / CO-CEO
-Location: Germany
+- Role: Head of Finance.io / Co-CEO
+- Location: Germany
