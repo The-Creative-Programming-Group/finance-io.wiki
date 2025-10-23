@@ -76,9 +76,9 @@ Deliverable: Design System + Developer Handoff package.
 
 Estimated duration: 7 days (Deadline 30.11.2025)
 
-### The Developer Handover: 30.11.2025
+**The Developer Handover: 30.11.2025**
 
-PHASE 7: Splitting parts and Planning
+### PHASE 7: Splitting parts and Planning
 
 Tasks: 
       - Create Issues / Tickets for each Task.
@@ -88,3 +88,29 @@ Tasks:
 Deliverable: Plan for the nexts weeks, everyone knows his task
 
 Estimated duration: 1 day (Deadline 01.12.2025)
+
+### PHASE 8: Dashboard, Analyse Pages and Transaction Pages
+
+Tasks: 
+       - Building the Dashboard UI and Backend
+       - Building the Analyse Pages UI and Backend
+       - Building the UI and Backend for Transaction Pages
+
+Deliverable: 
+
+Estimated duration: 14 days (Deadline 15.12.2025)
+
+### PHASE 9: Creating UI of Dashboard and Analyse Pages
+
+Tasks: 
+       - Building the UI for the Profile Page 
+       
+
+Deliverable: 
+
+Estimated duration: 1 day (Deadline 06.12.2025)
+
+
+
+
+
