@@ -100,15 +100,7 @@ Deliverable:
 
 Estimated duration: 14 days (Deadline 15.12.2025)
 
-### PHASE 9: Creating UI of Dashboard and Analyse Pages
-
-Tasks: 
-- Building the UI for the Profile Page 
-       
-
-Deliverable: 
-
-Estimated duration: 1 day (Deadline 06.12.2025)
+-- Will add more later --
 
 
 
